@@ -289,9 +289,9 @@
         ]
     },
     "RequestAnimSet": {
-        "prefix": "ESX.Steaming.RequestAnimSet",
+        "prefix": "ESX.Streaming.RequestAnimSet",
         "body": [
-            "ESX.Steaming.RequestAnimSet(set, cb)"
+            "ESX.Streaming.RequestAnimSet(set, cb)"
         ]
     },
     "RequestModel": {
