@@ -1,6 +1,6 @@
 id = "esx-legacy-snippets"
 name = "ESX Legacy Snippets"
-version = "0.0.1"
+version = "0.0.2"
 schema_version = 1
 authors = ["PHUMWIWAT <phumwiwat2547@gmail.com>"]
 description = "Snippets for ESX Legacy Lua."
